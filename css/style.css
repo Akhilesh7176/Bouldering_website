@@ -1,0 +1,60 @@
+.title-bg {
+  color: rgb(49, 141, 206);
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  font-size: 1.25rem;
+  color: black;
+}
+
+h1 {
+  text-align: center;
+  font-size: 7.5rem;
+  line-height: 1.1;
+}
+
+h2 {
+  color: #cb721c;
+  text-align: start;
+}
+.why-bouldering {
+  color: rgb(49, 141, 206);
+}
+a:hover {
+  cursor: pointer;
+}
+.background {
+  background-image: url("../images/simple-steps.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 100px;
+}
+
+.two-column {
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+  gap: 50px;
+  margin: 20px;
+}
+.experience {
+  padding: 10px;
+  background-color: rgb(49, 141, 206);
+  color: #ffffff;
+  border-style: double;
+  border-width: 5px;
+  border-color: black;
+}
+.footer-style {
+  font-size: 0.75rem;
+  color: #ffffff;
+  text-align: center;
+}
+footer {
+  border-style: double;
+  border-width: 5px;
+  border-color: black;
+  background-color: rgb(49, 141, 206);
+  padding: 10px;
+}
