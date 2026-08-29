@@ -1,11 +1,18 @@
 .title-bg {
   color: rgb(49, 141, 206);
 }
+.nav-bar {
+  display: flex;
+  gap: 600px;
+}
 body {
   font-family: sans-serif;
   line-height: 1.6;
   font-size: 1.25rem;
   color: black;
+}
+.wrapper {
+  width: 1000px;
 }
 
 h1 {
@@ -30,6 +37,7 @@ a:hover {
   background-position: center;
   background-size: cover;
   padding: 100px;
+  color: #ffffff;
 }
 
 .two-column {
